@@ -1,6 +1,6 @@
 {
-  "versionCode": 1037,
-  "versionName": "1.0.1037",
-  "changelog": "Apparence :\n• le fond d'écran personnalisé accepte une vidéo MP4, qui\n  tourne en boucle, sans le son, sur le menu principal\n• nouveau choix « Télécharger un fond d'écran » : des fonds\n  animés à récupérer directement depuis l'application\n• les deux réglages de fond sont regroupés sous « Thème »\n\nAffichage :\n• dans la liste des catégories, un libellé trop long défile\n  quand on s'arrête dessus\n• « Playlists enregistrées » indique le nombre de playlists\n  de l'onglet affiché\n• le bouton Fermer des écrans QR code ne s'étire plus sur\n  toute la largeur\n\nLa documentation a été mise à jour.",
-  "downloadUrl": "https://github.com/Webfred34/neptune-tv-updates/releases/download/1.0.1037/Neptune_1.0.1037.apk"
+  "versionCode": 1039,
+  "versionName": "1.0.1039",
+  "changelog": "Compatibilité :\n• l'installation réussit désormais sur les appareils qui\n  refusaient l'APK avec un message « package non valide »",
+  "downloadUrl": "https://github.com/Webfred34/neptune-tv-updates/releases/download/1.0.1039/Neptune_1.0.1039.apk"
 }
