@@ -114,11 +114,263 @@
       "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie.png"
     },
     {
+      "id": "nostalgie_60",
+      "name": "Nostalgie 60",
+      "genre": "Beatles, Gainsbourg, Presley",
+      "stream": "https://streaming.nrjaudio.fm/ousrg6m4z85f",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_60.jpg"
+    },
+    {
+      "id": "nostalgie_70",
+      "name": "Nostalgie 70",
+      "genre": "Stones, Dassin, Vartan",
+      "stream": "https://streaming.nrjaudio.fm/ouvtu2oarp52",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_70.jpg"
+    },
+    {
+      "id": "nostalgie_80",
+      "name": "Nostalgie 80",
+      "genre": "Collins, Daho, Alphaville",
+      "stream": "https://streaming.nrjaudio.fm/ou8ovpgk7oiu",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_80.jpg"
+    },
+    {
+      "id": "nostalgie_90",
+      "name": "Nostalgie 90",
+      "genre": "Axelle Red, Oasis, IAM",
+      "stream": "https://streaming.nrjaudio.fm/ousg2xm4z85f",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_90.jpg"
+    },
+    {
+      "id": "nostalgie_blues",
+      "name": "Nostalgie Blues",
+      "genre": "B.B. King, Muddy Waters",
+      "stream": "https://streaming.nrjaudio.fm/ou8ordgk7oiu",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_blues.jpg"
+    },
+    {
+      "id": "nostalgie_chansons_francaises",
+      "name": "Nostalgie Chansons françaises",
+      "genre": "Berger, Aznavour, Cabrel",
+      "stream": "https://streaming.nrjaudio.fm/ou3ci9uizv6i",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_chansons_francaises.jpg"
+    },
+    {
+      "id": "nostalgie_crooners",
+      "name": "Nostalgie Crooners",
+      "genre": "Sinatra, Martin, Nat King Cole",
+      "stream": "https://streaming.nrjaudio.fm/ou87xqgk7oiu",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_crooners.jpg"
+    },
+    {
+      "id": "nostalgie_disco_funk",
+      "name": "Nostalgie Disco Funk",
+      "genre": "Kool & The Gang, Donna Summer",
+      "stream": "https://streaming.nrjaudio.fm/ougf4brb92oc",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_disco_funk.jpg"
+    },
+    {
+      "id": "nostalgie_eurodance",
+      "name": "Nostalgie Eurodance",
+      "genre": "Gala, Corona, Ice MC",
+      "stream": "https://streaming.nrjaudio.fm/ouucsb5n3nje",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_eurodance.jpg"
+    },
+    {
+      "id": "nostalgie_funk",
+      "name": "Nostalgie Funk",
+      "genre": "Barry White, Earth Wind & Fire",
+      "stream": "https://streaming.nrjaudio.fm/ouhm27apu6pb",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_funk.jpg"
+    },
+    {
+      "id": "nostalgie_italo_disco",
+      "name": "Nostalgie Italo Disco",
+      "genre": "Sabrina, Ryan Paris, P Lion",
+      "stream": "https://streaming.nrjaudio.fm/oumvj78fnozc",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_italo_disco.jpg"
+    },
+    {
+      "id": "nostalgie_jazz",
+      "name": "Nostalgie Jazz",
+      "genre": "Benson, Krall, Sinatra",
+      "stream": "https://streaming.nrjaudio.fm/ouo6uw7nfibk",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_jazz.jpg"
+    },
+    {
+      "id": "nostalgie_legendes",
+      "name": "Nostalgie Légendes",
+      "genre": "Michael Jackson, Bob Marley, Donna Summer",
+      "stream": "https://streaming.nrjaudio.fm/ou8ouhgk7oiu",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_legendes.jpg"
+    },
+    {
+      "id": "nostalgie_new_wave",
+      "name": "Nostalgie New Wave",
+      "genre": "Cure, Simple Minds, OMD",
+      "stream": "https://streaming.nrjaudio.fm/oudj9w2h9r57",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_new_wave.jpg"
+    },
+    {
+      "id": "nostalgie_pop_rock",
+      "name": "Nostalgie Pop Rock",
+      "genre": "Police, Blondie, Clapton",
+      "stream": "https://streaming.nrjaudio.fm/ousr8wm4z85f",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_pop_rock.jpg"
+    },
+    {
+      "id": "nostalgie_rock",
+      "name": "Nostalgie Rock",
+      "genre": "Les grands classiques du rock",
+      "stream": "https://streaming.nrjaudio.fm/oudqjq2h9r57",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_rock.jpg"
+    },
+    {
+      "id": "nostalgie_slows",
+      "name": "Nostalgie Slows",
+      "genre": "Slows des années 70 à 90",
+      "stream": "https://streaming.nrjaudio.fm/ouq5ucyoeo8p",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_slows.jpg"
+    },
+    {
+      "id": "nostalgie_soul",
+      "name": "Nostalgie Soul",
+      "genre": "Marvin Gaye, Aretha Franklin",
+      "stream": "https://streaming.nrjaudio.fm/oudjpq2h9r57",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nostalgie_soul.jpg"
+    },
+    {
       "id": "nrj",
       "name": "NRJ",
       "genre": "Hits",
       "stream": "https://streaming.nrjaudio.fm/ou5k6tirv93h",
       "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj.png"
+    },
+    {
+      "id": "nrj_afro_hits",
+      "name": "NRJ Afro Hits",
+      "genre": "Wizkid, Naza, Burna Boy, Keblack",
+      "stream": "https://streaming.nrjaudio.fm/oug737rb92oc",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_afro_hits.jpg"
+    },
+    {
+      "id": "nrj_chill",
+      "name": "NRJ Chill",
+      "genre": "Trinix, Plüm, Lost Frequencies",
+      "stream": "https://streaming.nrjaudio.fm/oumrsk8fnozc",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_chill.jpg"
+    },
+    {
+      "id": "nrj_classic_hits",
+      "name": "NRJ Classic Hits",
+      "genre": "Beyoncé, Sean Paul, Maroon 5",
+      "stream": "https://streaming.nrjaudio.fm/oufdcptx4thg",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_classic_hits.jpg"
+    },
+    {
+      "id": "nrj_dance",
+      "name": "NRJ Dance",
+      "genre": "Daft Punk, Martin Solveig",
+      "stream": "https://streaming.nrjaudio.fm/ouou7nfibkyn",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_dance.jpg"
+    },
+    {
+      "id": "nrj_electro_chill",
+      "name": "NRJ Electro Chill",
+      "genre": "Klingande, Petit Biscuit, The Avener",
+      "stream": "https://streaming.nrjaudio.fm/ousrncm4z85f",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_electro_chill.jpg"
+    },
+    {
+      "id": "nrj_hits",
+      "name": "NRJ Hits",
+      "genre": "Gims, David Guetta, Lady Gaga",
+      "stream": "https://streaming.nrjaudio.fm/ouuk8j5n3nje",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_hits.jpg"
+    },
+    {
+      "id": "nrj_hits_2000",
+      "name": "NRJ Hits 2000",
+      "genre": "Black Eyed Peas, Rihanna, P!NK",
+      "stream": "https://streaming.nrjaudio.fm/ouotn47nfibk",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_hits_2000.jpg"
+    },
+    {
+      "id": "nrj_hits_2010",
+      "name": "NRJ Hits 2010",
+      "genre": "David Guetta, Bruno Mars, Gims",
+      "stream": "https://streaming.nrjaudio.fm/ouamh3w2dqao",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_hits_2010.jpg"
+    },
+    {
+      "id": "nrj_hits_80",
+      "name": "NRJ Hits 80",
+      "genre": "Michael Jackson, Goldman, Madonna",
+      "stream": "https://streaming.nrjaudio.fm/oujybtnxeb5p",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_hits_80.jpg"
+    },
+    {
+      "id": "nrj_hits_90",
+      "name": "NRJ Hits 90",
+      "genre": "Shaggy, Louise Attaque, Spice Girls",
+      "stream": "https://streaming.nrjaudio.fm/ou627gxp336f",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_hits_90.jpg"
+    },
+    {
+      "id": "nrj_k_pop",
+      "name": "NRJ K-Pop",
+      "genre": "BTS, BlackPink, Katseye",
+      "stream": "https://streaming.nrjaudio.fm/ouhs4wapu6pb",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_k_pop.jpg"
+    },
+    {
+      "id": "nrj_latino",
+      "name": "NRJ Latino",
+      "genre": "Rauw Alejandro, Floyymenor, Karol G",
+      "stream": "https://streaming.nrjaudio.fm/oumvyy8fnozc",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_latino.jpg"
+    },
+    {
+      "id": "nrj_made_in_france",
+      "name": "NRJ Made in France",
+      "genre": "Keen'V, Kendji, Gims",
+      "stream": "https://streaming.nrjaudio.fm/ouhsrapu6pbr",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_made_in_france.jpg"
+    },
+    {
+      "id": "nrj_party_hits",
+      "name": "NRJ Party Hits",
+      "genre": "Martin Garrix, Major Lazer, Kygo",
+      "stream": "https://streaming.nrjaudio.fm/oumvqt8fnozc",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_party_hits.jpg"
+    },
+    {
+      "id": "nrj_rap_francais",
+      "name": "NRJ Rap français",
+      "genre": "Orelsan, Nekfeu, Damso, Ninho",
+      "stream": "https://streaming.nrjaudio.fm/ounu8iqn5eyc",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_rap_francais.jpg"
+    },
+    {
+      "id": "nrj_rap_us",
+      "name": "NRJ Rap US",
+      "genre": "Kendrick Lamar, Drake, Eminem",
+      "stream": "https://streaming.nrjaudio.fm/ouw84bsk6j4d",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_rap_us.jpg"
+    },
+    {
+      "id": "nrj_reggae",
+      "name": "NRJ Reggae",
+      "genre": "Damian Marley, Danakil, Alborosie",
+      "stream": "https://streaming.nrjaudio.fm/ou5e7virv93h",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_reggae.jpg"
+    },
+    {
+      "id": "nrj_reggaeton",
+      "name": "NRJ Reggaeton",
+      "genre": "Daddy Yankee, Bad Bunny, J Balvin",
+      "stream": "https://streaming.nrjaudio.fm/ou8vs6gk7oiu",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/nrj_reggaeton.jpg"
     },
     {
       "id": "oui_fm",
@@ -159,7 +411,7 @@
       "id": "rfi",
       "name": "RFI",
       "genre": "Monde",
-      "stream": "http://live02.rfi.fr/rfirusse-96k.mp3",
+      "stream": "https://rfimonde64k.ice.infomaniak.ch/rfimonde-64.mp3",
       "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfi.png"
     },
     {
@@ -175,6 +427,48 @@
       "genre": "Humour",
       "stream": "https://streaming.nrjaudio.fm/ou8o8xgk7oiu?origine=fluxradios",
       "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rire_et_chansons.png"
+    },
+    {
+      "id": "rire_blagues",
+      "name": "Rire et Chansons Blagues",
+      "genre": "Plus de 1000 blagues différentes",
+      "stream": "https://streaming.nrjaudio.fm/oug7y8rb92oc",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rire_blagues.jpg"
+    },
+    {
+      "id": "rire_canulars",
+      "name": "Rire et Chansons Canulars",
+      "genre": "Canulars téléphoniques",
+      "stream": "https://streaming.nrjaudio.fm/ouwgjmsk6j4d",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rire_canulars.jpg"
+    },
+    {
+      "id": "rire_collectors",
+      "name": "Rire et Chansons Collectors",
+      "genre": "Les stars des 60's 70's et 80's",
+      "stream": "https://streaming.nrjaudio.fm/ouukrq5n3nje",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rire_collectors.jpg"
+    },
+    {
+      "id": "rire_comedy_club",
+      "name": "Rire et Chansons Comedy Club",
+      "genre": "S. Pintault, Y. Sallese, N. Boitel",
+      "stream": "https://streaming.nrjaudio.fm/ouhmszapu6pb",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rire_comedy_club.jpg"
+    },
+    {
+      "id": "rire_sketches",
+      "name": "Rire et Chansons Sketches",
+      "genre": "Les stars du rire",
+      "stream": "https://streaming.nrjaudio.fm/ou8oqegk7oiu",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rire_sketches.jpg"
+    },
+    {
+      "id": "rire_stand_up",
+      "name": "Rire et Chansons Stand-up",
+      "genre": "Edgar Yves, Marine Leonardi",
+      "stream": "https://streaming.nrjaudio.fm/oua8brw2dqao",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rire_stand_up.jpg"
     },
     {
       "id": "rmc",
@@ -196,6 +490,48 @@
       "genre": "Pop-rock",
       "stream": "http://icecast.rtl2.fr/rtl2-1-44-128?listen=webCwsBCggNCQgLDQUGBAcGBg",
       "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rtl2.png"
+    },
+    {
+      "id": "rtl2_80",
+      "name": "RTL2 80",
+      "genre": "Années 80",
+      "stream": "https://hls.rtl2.fr/radio/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/rtl2-80/short/index.m3u8",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rtl2_80.png"
+    },
+    {
+      "id": "rtl2_classic_rock",
+      "name": "RTL2 Classic Rock",
+      "genre": "Classic rock",
+      "stream": "https://hls.rtl2.fr/radio/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/rtl2-classic-rock/short/index.m3u8",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rtl2_classic_rock.png"
+    },
+    {
+      "id": "rtl2_made_in_france",
+      "name": "RTL2 Made In France",
+      "genre": "Pop-rock français",
+      "stream": "https://hls.rtl2.fr/radio/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/rtl2-made-in-france/short/index.m3u8",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rtl2_made_in_france.png"
+    },
+    {
+      "id": "rtl2_new_wave",
+      "name": "RTL2 New Wave",
+      "genre": "New wave",
+      "stream": "https://hls.rtl2.fr/radio/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/wr-rtl2-new-wave/short/index.m3u8",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rtl2_new_wave.png"
+    },
+    {
+      "id": "rtl2_sur_la_route",
+      "name": "RTL2 Sur la route",
+      "genre": "Pop-rock",
+      "stream": "https://hls.rtl2.fr/radio/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/rtl2-sur-la-route/short/index.m3u8",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rtl2_sur_la_route.png"
+    },
+    {
+      "id": "rtl2_wango_tango",
+      "name": "RTL2 Wango Tango",
+      "genre": "Rock",
+      "stream": "https://hls.rtl2.fr/radio/webpHJPXnXrN7B6J7Q8mcqmxP/webradio/rtl2-wango-tango-by-zegut/short/index.m3u8",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rtl2_wango_tango.png"
     },
     {
       "id": "skyrock",
