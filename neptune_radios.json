@@ -422,6 +422,202 @@
       "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm.png"
     },
     {
+      "id": "rfm_100_francais",
+      "name": "RFM 100% français",
+      "genre": "Variété française",
+      "stream": "https://rfm.lmn.fm/rfm-wr11.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_100_francais.png"
+    },
+    {
+      "id": "rfm_2000",
+      "name": "RFM 2000",
+      "genre": "Années 2000",
+      "stream": "https://rfm.lmn.fm/rfm-wr20.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_2000.png"
+    },
+    {
+      "id": "rfm_2010",
+      "name": "RFM 2010",
+      "genre": "Années 2010",
+      "stream": "https://rfm.lmn.fm/rfm-wr21.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_2010.png"
+    },
+    {
+      "id": "rfm_70s",
+      "name": "RFM 70's",
+      "genre": "Années 70",
+      "stream": "https://rfm.lmn.fm/rfm-wr16.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_70s.png"
+    },
+    {
+      "id": "rfm_80",
+      "name": "RFM 80",
+      "genre": "Années 80",
+      "stream": "https://rfm.lmn.fm/rfm-wr4.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_80.png"
+    },
+    {
+      "id": "rfm_80_90",
+      "name": "RFM 80-90",
+      "genre": "Années 80 et 90",
+      "stream": "https://rfm.lmn.fm/rfm-wr14.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_80_90.png"
+    },
+    {
+      "id": "rfm_california",
+      "name": "RFM California",
+      "genre": "Pop-rock californien",
+      "stream": "https://rfm.lmn.fm/rfm-wr17.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_california.png"
+    },
+    {
+      "id": "rfm_chagrins_d_amour",
+      "name": "RFM Chagrins d'amour",
+      "genre": "Chansons de rupture",
+      "stream": "https://rfm.lmn.fm/rfm-wr15.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_chagrins_d_amour.png"
+    },
+    {
+      "id": "rfm_collector",
+      "name": "RFM Collector",
+      "genre": "Raretés et grands classiques",
+      "stream": "https://rfm.lmn.fm/rfm-wr1.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_collector.png"
+    },
+    {
+      "id": "rfm_disco",
+      "name": "RFM Disco",
+      "genre": "Disco",
+      "stream": "https://rfm.lmn.fm/rfm-wr29.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_disco.png"
+    },
+    {
+      "id": "rfm_funk",
+      "name": "RFM Funk",
+      "genre": "Funk",
+      "stream": "https://rfm.lmn.fm/rfm-wr27.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_funk.png"
+    },
+    {
+      "id": "rfm_italie",
+      "name": "RFM Italie",
+      "genre": "Chanson et disco italiennes",
+      "stream": "https://rfm.lmn.fm/rfm-wr24.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_italie.png"
+    },
+    {
+      "id": "rfm_la_radio_couleur",
+      "name": "RFM La radio couleur",
+      "genre": "Variété, comme à l'antenne",
+      "stream": "https://rfm.lmn.fm/rfm-wr3.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_la_radio_couleur.png"
+    },
+    {
+      "id": "rfm_live",
+      "name": "RFM Live",
+      "genre": "Versions live et concerts",
+      "stream": "https://rfm.lmn.fm/rfm-wr22.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_live.png"
+    },
+    {
+      "id": "rfm_lounge",
+      "name": "RFM Lounge",
+      "genre": "Lounge",
+      "stream": "https://rfm.lmn.fm/rfm-wr6.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_lounge.png"
+    },
+    {
+      "id": "rfm_love_songs",
+      "name": "RFM Love Songs",
+      "genre": "Chansons d'amour",
+      "stream": "https://rfm.lmn.fm/rfm-wr9.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_love_songs.png"
+    },
+    {
+      "id": "rfm_new_wave",
+      "name": "RFM New Wave",
+      "genre": "New wave",
+      "stream": "https://rfm.lmn.fm/rfm-wr12.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_new_wave.png"
+    },
+    {
+      "id": "rfm_night_fever",
+      "name": "RFM Night Fever",
+      "genre": "Nuits disco",
+      "stream": "https://rfm.lmn.fm/rfm-wr2.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_night_fever.png"
+    },
+    {
+      "id": "rfm_noel",
+      "name": "RFM Noël",
+      "genre": "Chansons de Noël",
+      "stream": "https://rfm.lmn.fm/rfm-wr25.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_noel.png"
+    },
+    {
+      "id": "rfm_on_the_road",
+      "name": "RFM On the road",
+      "genre": "Pour la route",
+      "stream": "https://rfm.lmn.fm/rfm-wr26.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_on_the_road.png"
+    },
+    {
+      "id": "rfm_party_80",
+      "name": "RFM Party 80",
+      "genre": "Soirée années 80",
+      "stream": "https://rfm.lmn.fm/rfm-wr30.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_party_80.png"
+    },
+    {
+      "id": "rfm_party_90",
+      "name": "RFM Party 90",
+      "genre": "Soirée années 90",
+      "stream": "https://rfm.lmn.fm/rfm-wr5.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_party_90.png"
+    },
+    {
+      "id": "rfm_pop_rock",
+      "name": "RFM Pop-Rock",
+      "genre": "Pop-rock",
+      "stream": "https://rfm.lmn.fm/rfm-wr10.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_pop_rock.png"
+    },
+    {
+      "id": "rfm_run_fit",
+      "name": "RFM Run & Fit",
+      "genre": "Rythmes pour le sport",
+      "stream": "https://rfm.lmn.fm/rfm-wr28.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_run_fit.png"
+    },
+    {
+      "id": "rfm_slow",
+      "name": "RFM Slow",
+      "genre": "Slows",
+      "stream": "https://rfm.lmn.fm/rfm-wr13.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_slow.png"
+    },
+    {
+      "id": "rfm_top_50",
+      "name": "RFM Top 50",
+      "genre": "Les tubes du Top 50",
+      "stream": "https://rfm.lmn.fm/rfm-wr7.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_top_50.png"
+    },
+    {
+      "id": "rfm_west_coast",
+      "name": "RFM West Coast",
+      "genre": "Soft rock américain",
+      "stream": "https://rfm.lmn.fm/rfm-wr19.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_west_coast.png"
+    },
+    {
+      "id": "rfm_zen",
+      "name": "RFM Zen",
+      "genre": "Titres calmes",
+      "stream": "https://rfm.lmn.fm/rfm-wr23.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/rfm_zen.png"
+    },
+    {
       "id": "rire_et_chansons",
       "name": "Rire et Chansons",
       "genre": "Humour",
