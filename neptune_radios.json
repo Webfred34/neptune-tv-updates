@@ -100,6 +100,62 @@
       "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/m_radio.png"
     },
     {
+      "id": "melody_d_azur",
+      "name": "Melody d'Azur",
+      "genre": "Vintage sur la Côte d'Azur",
+      "stream": "https://stream.rcs.revma.com/4ty9verpuf9uv",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/melody_d_azur.jpg"
+    },
+    {
+      "id": "melody_douce",
+      "name": "Melody Douce",
+      "genre": "Ballades et chansons d'amour",
+      "stream": "https://stream.rcs.revma.com/cvt1twwbyf9uv",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/melody_douce.jpg"
+    },
+    {
+      "id": "melody_in_paris",
+      "name": "Melody in Paris",
+      "genre": "La France a ses chansons",
+      "stream": "https://stream.rcs.revma.com/96a3ac2byf9uv",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/melody_in_paris.jpg"
+    },
+    {
+      "id": "melody_palace",
+      "name": "Melody Palace",
+      "genre": "Jazz, soul et crooners",
+      "stream": "https://stream.rcs.revma.com/bpgewwwtc43vv",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/melody_palace.jpg"
+    },
+    {
+      "id": "melody_soul_collection",
+      "name": "Melody Soul Collection",
+      "genre": "Soul, funk et disco",
+      "stream": "https://stream.rcs.revma.com/m59b5ub8203vv",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/melody_soul_collection.jpg"
+    },
+    {
+      "id": "melody_vintage",
+      "name": "Melody Vintage",
+      "genre": "Années 60 à 80",
+      "stream": "https://stream.rcs.revma.com/5a05fstup42vv",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/melody_vintage.jpg"
+    },
+    {
+      "id": "melody_walkman",
+      "name": "Melody Walkman",
+      "genre": "Standards et chansons françaises",
+      "stream": "https://stream.rcs.revma.com/tsmxsrn6ky3vv",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/melody_walkman.jpg"
+    },
+    {
+      "id": "melody_zen",
+      "name": "Melody Zen",
+      "genre": "Détente, des années 70 aux 2000",
+      "stream": "https://stream.rcs.revma.com/gnn6u7czd8uvv",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/melody_zen.jpg"
+    },
+    {
       "id": "mouv",
       "name": "Mouv",
       "genre": "Hip-hop",
