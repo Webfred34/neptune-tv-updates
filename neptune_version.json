@@ -1,6 +1,6 @@
 {
-  "versionCode": 1194,
-  "versionName": "1.0.1194",
-  "changelog": "Lecture :\n\n• le son fonctionne à présent sur les films et séries\n  dont la piste Dolby (AC3) est en stéréo, avec certaines box\n  qui répondaient pouvoir le gérer alors qu'il n'en était rien.\n  Merci à poilodo2002 pour les logs\n\nRadios :\n\n• 28 déclinaisons de RFM rejoignent le catalogue :\n  RFM 100% français, RFM 2000, RFM Zen, RFM Noël et les autres\n• les huit webradios de Melody aussi : Vintage, d'Azur, Douce,\n  in Paris, Palace, Soul Collection, Walkman et Zen\n• dans Médias puis Radios, le nombre de radios s'affiche à côté du titre\n• les radios ajoutées au catalogue prennent leur place alphabétique\n  dans vos favoris, au lieu de s'accumuler en fin de liste\n\nFavoris :\n\n• les radios que vous rangez dans un groupe s'affichent bien\n  quand vous ouvrez le groupe, au lieu de le laisser vide.\n  Merci à Pless d'avoir remonté le problème\n• un groupe que vous venez de créer s'affiche aussitôt dans la liste,\n  et le message de confirmation rappelle qu'il est à retrouver dans Favoris",
-  "downloadUrl": "https://github.com/Webfred34/neptune-tv-updates/releases/download/1.0.1194/Neptune_1.0.1194.apk"
+  "versionCode": 1201,
+  "versionName": "1.0.1201",
+  "changelog": "Films et séries :\n\n• un bouton « Fiche » rejoint les contrôles du lecteur,\n  sur la box comme sur téléphone et tablette : il ouvre\n  l'affiche, le résumé et le casting de ce que vous regardez,\n  sans quitter la vidéo\n• la lecture se met en pause le temps de la consultation,\n  et repart exactement où elle s'était arrêtée\n• un acteur ouvre sa propre fiche, comme dans le catalogue",
+  "downloadUrl": "https://github.com/Webfred34/neptune-tv-updates/releases/download/1.0.1201/Neptune_1.0.1201.apk"
 }
