@@ -1,0 +1,765 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "id": "allzic",
+      "name": "Allzic Radio",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic.png",
+      "themes": [
+        {
+          "id": "classique",
+          "name": "Classique"
+        },
+        {
+          "id": "enfants",
+          "name": "Enfants et familles"
+        },
+        {
+          "id": "monde",
+          "name": "Musiques du monde"
+        },
+        {
+          "id": "rock",
+          "name": "Rock et country"
+        },
+        {
+          "id": "ambiances",
+          "name": "Ambiances"
+        },
+        {
+          "id": "jazz_soul",
+          "name": "Jazz, soul et funk"
+        },
+        {
+          "id": "decennies",
+          "name": "Décennies"
+        },
+        {
+          "id": "rap",
+          "name": "Rap"
+        },
+        {
+          "id": "tops",
+          "name": "Tops et nouveautés"
+        },
+        {
+          "id": "artistes",
+          "name": "Artistes et thématiques"
+        }
+      ]
+    }
+  ],
+  "stations": [
+    {
+      "id": "allzic_acoustique",
+      "name": "Acoustique",
+      "genre": "Guitares et versions dépouillées",
+      "stream": "https://allzic67.ice.infomaniak.ch/allzic67-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_acoustique.png",
+      "group": "allzic",
+      "theme": "rock"
+    },
+    {
+      "id": "allzic_africa",
+      "name": "Africa",
+      "genre": "Les musiques du continent africain",
+      "stream": "https://allzic51.ice.infomaniak.ch/allzic51.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_africa.png",
+      "group": "allzic",
+      "theme": "monde"
+    },
+    {
+      "id": "allzic_afro_house",
+      "name": "Afro House",
+      "genre": "House et rythmes afro",
+      "stream": "https://allzic79.ice.infomaniak.ch/allzic79-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_afro_house.png",
+      "group": "allzic",
+      "theme": "monde"
+    },
+    {
+      "id": "allzic_annees_2000",
+      "name": "Années 2000",
+      "genre": "Les années deux mille",
+      "stream": "https://allzic49.ice.infomaniak.ch/allzic49.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_annees_2000.png",
+      "group": "allzic",
+      "theme": "decennies"
+    },
+    {
+      "id": "allzic_annees_50",
+      "name": "Années 50",
+      "genre": "Les années cinquante",
+      "stream": "https://allzic29.ice.infomaniak.ch/allzic29.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_annees_50.png",
+      "group": "allzic",
+      "theme": "decennies"
+    },
+    {
+      "id": "allzic_annees_60",
+      "name": "Années 60",
+      "genre": "Les années soixante",
+      "stream": "https://allzic081annees60.ice.infomaniak.ch/allzic081annees60-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_annees_60.png",
+      "group": "allzic",
+      "theme": "decennies"
+    },
+    {
+      "id": "allzic_annees_70",
+      "name": "Années 70",
+      "genre": "Les années soixante-dix",
+      "stream": "https://allzic50.ice.infomaniak.ch/allzic50.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_annees_70.png",
+      "group": "allzic",
+      "theme": "decennies"
+    },
+    {
+      "id": "allzic_annees_80",
+      "name": "Années 80",
+      "genre": "Les années quatre-vingt",
+      "stream": "https://allzic08.ice.infomaniak.ch/allzic08.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_annees_80.png",
+      "group": "allzic",
+      "theme": "decennies"
+    },
+    {
+      "id": "allzic_annees_90",
+      "name": "Années 90",
+      "genre": "Les années quatre-vingt-dix",
+      "stream": "https://allzic24.ice.infomaniak.ch/allzic24.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_annees_90.png",
+      "group": "allzic",
+      "theme": "decennies"
+    },
+    {
+      "id": "allzic_bach",
+      "name": "Bach",
+      "genre": "L'œuvre de Jean-Sébastien Bach",
+      "stream": "https://allzicradiobach.ice.infomaniak.ch/allzicradiobach-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_bach.png",
+      "group": "allzic",
+      "theme": "classique"
+    },
+    {
+      "id": "allzic_beethoven",
+      "name": "Beethoven",
+      "genre": "L'œuvre de Ludwig van Beethoven",
+      "stream": "https://allzicradiobeethoven.ice.infomaniak.ch/allzicradiobeethoven-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_beethoven.png",
+      "group": "allzic",
+      "theme": "classique"
+    },
+    {
+      "id": "allzic_black_music",
+      "name": "Black Music",
+      "genre": "Soul, funk et R&B",
+      "stream": "https://allzic04.ice.infomaniak.ch/allzic04.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_black_music.png",
+      "group": "allzic",
+      "theme": "jazz_soul"
+    },
+    {
+      "id": "allzic_blues",
+      "name": "Blues",
+      "genre": "Du Delta à Chicago",
+      "stream": "https://allzic09.ice.infomaniak.ch/allzic09.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_blues.png",
+      "group": "allzic",
+      "theme": "jazz_soul"
+    },
+    {
+      "id": "allzic_brazil",
+      "name": "Brazil",
+      "genre": "Samba, bossa et musiques brésiliennes",
+      "stream": "https://allzic19.ice.infomaniak.ch/allzic19.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_brazil.png",
+      "group": "allzic",
+      "theme": "monde"
+    },
+    {
+      "id": "allzic_chill_out",
+      "name": "Chill Out",
+      "genre": "Électro douce et downtempo",
+      "stream": "https://allzic53.ice.infomaniak.ch/allzic53.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_chill_out.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_chopin",
+      "name": "Chopin",
+      "genre": "L'œuvre de Frédéric Chopin",
+      "stream": "https://allzicradiochopin.ice.infomaniak.ch/allzicradiochopin-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_chopin.png",
+      "group": "allzic",
+      "theme": "classique"
+    },
+    {
+      "id": "allzic_classique",
+      "name": "Classique",
+      "genre": "Les grands classiques",
+      "stream": "https://allzic06.ice.infomaniak.ch/allzic06.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_classique.png",
+      "group": "allzic",
+      "theme": "classique"
+    },
+    {
+      "id": "allzic_comedies_musicales",
+      "name": "Comédies musicales",
+      "genre": "Des planches à l'écran",
+      "stream": "https://allzic46.ice.infomaniak.ch/allzic46.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_comedies_musicales.png",
+      "group": "allzic",
+      "theme": "enfants"
+    },
+    {
+      "id": "allzic_comptines",
+      "name": "Comptines",
+      "genre": "Les comptines de toujours",
+      "stream": "https://allzic05.ice.infomaniak.ch/allzic05.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_comptines.png",
+      "group": "allzic",
+      "theme": "enfants"
+    },
+    {
+      "id": "allzic_country",
+      "name": "Country",
+      "genre": "La country américaine",
+      "stream": "https://allzic32.ice.infomaniak.ch/allzic32.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_country.png",
+      "group": "allzic",
+      "theme": "rock"
+    },
+    {
+      "id": "allzic_dancefloor",
+      "name": "Dancefloor",
+      "genre": "Les tubes des pistes",
+      "stream": "https://allzic07.ice.infomaniak.ch/allzic07.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_dancefloor.png",
+      "group": "allzic",
+      "theme": "jazz_soul"
+    },
+    {
+      "id": "allzic_deep_disco",
+      "name": "Deep Disco",
+      "genre": "Les raretés du disco",
+      "stream": "https://allzic31.ice.infomaniak.ch/allzic31.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_deep_disco.png",
+      "group": "allzic",
+      "theme": "jazz_soul"
+    },
+    {
+      "id": "allzic_disco",
+      "name": "Disco",
+      "genre": "Les nuits disco",
+      "stream": "https://allzic36.ice.infomaniak.ch/allzic36.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_disco.png",
+      "group": "allzic",
+      "theme": "jazz_soul"
+    },
+    {
+      "id": "allzic_disney",
+      "name": "Disney",
+      "genre": "Les chansons des grands dessins animés",
+      "stream": "https://allzic52.ice.infomaniak.ch/allzic52.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_disney.png",
+      "group": "allzic",
+      "theme": "enfants"
+    },
+    {
+      "id": "allzic_electro_remix",
+      "name": "Electro Remix",
+      "genre": "Les remix électro",
+      "stream": "https://allzic57.ice.infomaniak.ch/allzic57.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_electro_remix.png",
+      "group": "allzic",
+      "theme": "jazz_soul"
+    },
+    {
+      "id": "allzic_enfants_0_4_ans",
+      "name": "Enfants 0-4 ans",
+      "genre": "Berceuses et premières chansons",
+      "stream": "https://allzic14.ice.infomaniak.ch/allzic14.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_enfants_0_4_ans.png",
+      "group": "allzic",
+      "theme": "enfants"
+    },
+    {
+      "id": "allzic_enfants_4_7_ans",
+      "name": "Enfants 4-7 ans",
+      "genre": "Chansons de maternelle",
+      "stream": "https://allzic15.ice.infomaniak.ch/allzic15.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_enfants_4_7_ans.png",
+      "group": "allzic",
+      "theme": "enfants"
+    },
+    {
+      "id": "allzic_enfants_7_12_ans",
+      "name": "Enfants 7-12 ans",
+      "genre": "Les tubes des grands enfants",
+      "stream": "https://allzic16.ice.infomaniak.ch/allzic16.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_enfants_7_12_ans.png",
+      "group": "allzic",
+      "theme": "enfants"
+    },
+    {
+      "id": "allzic_fabulous_mix",
+      "name": "Fabulous Mix",
+      "genre": "Un mélange de tubes",
+      "stream": "https://allzic80.ice.infomaniak.ch/allzic80-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_fabulous_mix.png",
+      "group": "allzic",
+      "theme": "tops"
+    },
+    {
+      "id": "allzic_faire_la_fete",
+      "name": "Faire la fête",
+      "genre": "De quoi lancer une soirée",
+      "stream": "https://allzic26.ice.infomaniak.ch/allzic26.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_faire_la_fete.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_fitness",
+      "name": "Fitness",
+      "genre": "Rythmes pour le sport",
+      "stream": "https://allzic13.ice.infomaniak.ch/allzic13.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_fitness.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_funk",
+      "name": "Funk",
+      "genre": "Le funk des années 70 et 80",
+      "stream": "https://allzic11.ice.infomaniak.ch/allzic11.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_funk.png",
+      "group": "allzic",
+      "theme": "jazz_soul"
+    },
+    {
+      "id": "allzic_gims",
+      "name": "Gims",
+      "genre": "L'œuvre de Gims",
+      "stream": "https://allzic37.ice.infomaniak.ch/allzic37.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_gims.png",
+      "group": "allzic",
+      "theme": "artistes"
+    },
+    {
+      "id": "allzic_golds_francais",
+      "name": "Golds français",
+      "genre": "Les classiques de la chanson française",
+      "stream": "https://allzic30.ice.infomaniak.ch/allzic30.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_golds_francais.png",
+      "group": "allzic",
+      "theme": "decennies"
+    },
+    {
+      "id": "allzic_gothique",
+      "name": "Gothique",
+      "genre": "Rock gothique et cold wave",
+      "stream": "https://allzic27.ice.infomaniak.ch/allzic27.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_gothique.png",
+      "group": "allzic",
+      "theme": "rock"
+    },
+    {
+      "id": "allzic_hard_et_heavy",
+      "name": "Hard & Heavy",
+      "genre": "Hard rock et heavy metal",
+      "stream": "https://allzic18.ice.infomaniak.ch/allzic18.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_hard_et_heavy.png",
+      "group": "allzic",
+      "theme": "rock"
+    },
+    {
+      "id": "allzic_hits_francais",
+      "name": "Hits français",
+      "genre": "Les tubes français du moment",
+      "stream": "https://allzic060.ice.infomaniak.ch/allzic060.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_hits_francais.png",
+      "group": "allzic",
+      "theme": "tops"
+    },
+    {
+      "id": "allzic_humour",
+      "name": "Humour",
+      "genre": "Sketches et chansons drôles",
+      "stream": "https://allzic25.ice.infomaniak.ch/allzic25.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_humour.png",
+      "group": "allzic",
+      "theme": "artistes"
+    },
+    {
+      "id": "allzic_italia",
+      "name": "Italia",
+      "genre": "La chanson italienne",
+      "stream": "https://allzic35.ice.infomaniak.ch/allzic35.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_italia.png",
+      "group": "allzic",
+      "theme": "monde"
+    },
+    {
+      "id": "allzic_jazz",
+      "name": "Jazz",
+      "genre": "Les standards du jazz",
+      "stream": "https://allzic40.ice.infomaniak.ch/allzic40.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_jazz.png",
+      "group": "allzic",
+      "theme": "jazz_soul"
+    },
+    {
+      "id": "allzic_jazz_lounge",
+      "name": "Jazz Lounge",
+      "genre": "Jazz d'ambiance",
+      "stream": "https://allzic03.ice.infomaniak.ch/allzic03.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_jazz_lounge.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_johnny_hallyday",
+      "name": "Johnny Hallyday",
+      "genre": "L'œuvre de Johnny Hallyday",
+      "stream": "https://allzic56.ice.infomaniak.ch/allzic56.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_johnny_hallyday.png",
+      "group": "allzic",
+      "theme": "artistes"
+    },
+    {
+      "id": "allzic_kitsch",
+      "name": "Kitsch",
+      "genre": "Les tubes qu'on n'avoue pas",
+      "stream": "https://allzic59.ice.infomaniak.ch/allzic59.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_kitsch.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_latino",
+      "name": "Latino",
+      "genre": "Salsa, cumbia et rythmes latins",
+      "stream": "https://allzic39.ice.infomaniak.ch/allzic39.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_latino.png",
+      "group": "allzic",
+      "theme": "monde"
+    },
+    {
+      "id": "allzic_les_enfoires",
+      "name": "Les Enfoirés",
+      "genre": "Les spectacles des Enfoirés",
+      "stream": "https://allzic12.ice.infomaniak.ch/allzic12.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_les_enfoires.png",
+      "group": "allzic",
+      "theme": "artistes"
+    },
+    {
+      "id": "allzic_live_francais",
+      "name": "Live français",
+      "genre": "Versions live et concerts",
+      "stream": "https://allzic44.ice.infomaniak.ch/allzic44.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_live_francais.png",
+      "group": "allzic",
+      "theme": "tops"
+    },
+    {
+      "id": "allzic_live_international",
+      "name": "Live international",
+      "genre": "Concerts du monde entier",
+      "stream": "https://allzic45.ice.infomaniak.ch/allzic45.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_live_international.png",
+      "group": "allzic",
+      "theme": "tops"
+    },
+    {
+      "id": "allzic_lo_fi",
+      "name": "Lo-fi",
+      "genre": "Beats lo-fi pour travailler",
+      "stream": "https://allzic62.ice.infomaniak.ch/allzic62.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_lo_fi.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_lounge",
+      "name": "Lounge",
+      "genre": "Ambiance feutrée",
+      "stream": "https://allzic21.ice.infomaniak.ch/allzic21.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_lounge.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_love",
+      "name": "Love",
+      "genre": "Chansons d'amour",
+      "stream": "https://allzic34.ice.infomaniak.ch/allzic34.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_love.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_madonna",
+      "name": "Madonna",
+      "genre": "L'œuvre de Madonna",
+      "stream": "https://allzic42.ice.infomaniak.ch/allzic42.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_madonna.png",
+      "group": "allzic",
+      "theme": "artistes"
+    },
+    {
+      "id": "allzic_mozart",
+      "name": "Mozart",
+      "genre": "L'œuvre de Wolfgang Amadeus Mozart",
+      "stream": "https://allzicradiomozart.ice.infomaniak.ch/allzicradiomozart-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_mozart.png",
+      "group": "allzic",
+      "theme": "classique"
+    },
+    {
+      "id": "allzic_musique_orientale",
+      "name": "Musique orientale",
+      "genre": "Les musiques du Maghreb et du Levant",
+      "stream": "https://allzic33.ice.infomaniak.ch/allzic33.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_musique_orientale.png",
+      "group": "allzic",
+      "theme": "monde"
+    },
+    {
+      "id": "allzic_musiques_d_animes",
+      "name": "Musiques d'animés",
+      "genre": "Génériques de japanimation",
+      "stream": "https://allzic66.ice.infomaniak.ch/allzic66-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_musiques_d_animes.png",
+      "group": "allzic",
+      "theme": "enfants"
+    },
+    {
+      "id": "allzic_new_wave",
+      "name": "New Wave",
+      "genre": "La new wave des années 80",
+      "stream": "https://allzic058.ice.infomaniak.ch/allzic058.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_new_wave.png",
+      "group": "allzic",
+      "theme": "rock"
+    },
+    {
+      "id": "allzic_noel",
+      "name": "Noël",
+      "genre": "Les chansons de Noël",
+      "stream": "https://allzic082noel.ice.infomaniak.ch/allzic082noel-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_noel.png",
+      "group": "allzic",
+      "theme": "artistes"
+    },
+    {
+      "id": "allzic_nouveautes_francaises",
+      "name": "Nouveautés françaises",
+      "genre": "Les sorties francophones",
+      "stream": "https://allzic23.ice.infomaniak.ch/allzic23.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_nouveautes_francaises.png",
+      "group": "allzic",
+      "theme": "tops"
+    },
+    {
+      "id": "allzic_piano_classique",
+      "name": "Piano classique",
+      "genre": "Le piano, de Bach à Satie",
+      "stream": "https://allzic47.ice.infomaniak.ch/allzic47.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_piano_classique.png",
+      "group": "allzic",
+      "theme": "classique"
+    },
+    {
+      "id": "allzic_pop_queens",
+      "name": "Pop Queens",
+      "genre": "Les reines de la pop",
+      "stream": "https://allzic54.ice.infomaniak.ch/allzic54.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_pop_queens.png",
+      "group": "allzic",
+      "theme": "artistes"
+    },
+    {
+      "id": "allzic_pop_rock",
+      "name": "Pop-Rock",
+      "genre": "Pop et rock mêlés",
+      "stream": "https://allzic68.ice.infomaniak.ch/allzic68-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_pop_rock.png",
+      "group": "allzic",
+      "theme": "rock"
+    },
+    {
+      "id": "allzic_rap_90",
+      "name": "Rap 90",
+      "genre": "L'âge d'or du rap",
+      "stream": "https://allzic69rap90.ice.infomaniak.ch/allzic69rap90-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_rap_90.png",
+      "group": "allzic",
+      "theme": "rap"
+    },
+    {
+      "id": "allzic_rap_francais",
+      "name": "Rap français",
+      "genre": "Le rap francophone",
+      "stream": "https://allzic02.ice.infomaniak.ch/allzic02.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_rap_francais.png",
+      "group": "allzic",
+      "theme": "rap"
+    },
+    {
+      "id": "allzic_rap_hits",
+      "name": "Rap Hits",
+      "genre": "Les tubes du rap",
+      "stream": "https://allzic76.ice.infomaniak.ch/allzic76-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_rap_hits.png",
+      "group": "allzic",
+      "theme": "rap"
+    },
+    {
+      "id": "allzic_rap_us",
+      "name": "Rap US",
+      "genre": "Le rap américain",
+      "stream": "https://allzic01.ice.infomaniak.ch/allzic01.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_rap_us.png",
+      "group": "allzic",
+      "theme": "rap"
+    },
+    {
+      "id": "allzic_r_et_b",
+      "name": "R&B",
+      "genre": "Le rhythm and blues d'aujourd'hui",
+      "stream": "https://allzic10.ice.infomaniak.ch/allzic10.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_r_et_b.png",
+      "group": "allzic",
+      "theme": "jazz_soul"
+    },
+    {
+      "id": "allzic_reggae",
+      "name": "Reggae",
+      "genre": "Du roots au dancehall",
+      "stream": "https://allzic43.ice.infomaniak.ch/allzic43.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_reggae.png",
+      "group": "allzic",
+      "theme": "monde"
+    },
+    {
+      "id": "allzic_reggaeton",
+      "name": "Reggaeton",
+      "genre": "Les tubes du reggaeton",
+      "stream": "https://allzicradioreggaeton.ice.infomaniak.ch/allzicradioreggaeton-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_reggaeton.png",
+      "group": "allzic",
+      "theme": "monde"
+    },
+    {
+      "id": "allzic_rnboi",
+      "name": "RnBoi",
+      "genre": "Le R&B français de RnBoi",
+      "stream": "https://allzic91rnboi.ice.infomaniak.ch/allzic91rnboi-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_rnboi.png",
+      "group": "allzic",
+      "theme": "artistes"
+    },
+    {
+      "id": "allzic_road_trip",
+      "name": "Road Trip",
+      "genre": "Pour la route",
+      "stream": "https://allzic38.ice.infomaniak.ch/allzic38.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_road_trip.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_rock_ballad",
+      "name": "Rock Ballad",
+      "genre": "Les ballades du rock",
+      "stream": "https://allzic70rockballad.ice.infomaniak.ch/allzic70rockballad-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_rock_ballad.png",
+      "group": "allzic",
+      "theme": "rock"
+    },
+    {
+      "id": "allzic_rock_fm",
+      "name": "Rock FM",
+      "genre": "Le rock des radios",
+      "stream": "https://allzic17.ice.infomaniak.ch/allzic17.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_rock_fm.png",
+      "group": "allzic",
+      "theme": "rock"
+    },
+    {
+      "id": "allzic_summer",
+      "name": "Summer",
+      "genre": "Les tubes de l'été",
+      "stream": "https://allzic77.ice.infomaniak.ch/allzic77-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_summer.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_the_weeknd",
+      "name": "The Weeknd",
+      "genre": "L'œuvre de The Weeknd",
+      "stream": "https://allzic78.ice.infomaniak.ch/allzic78-128.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_the_weeknd.png",
+      "group": "allzic",
+      "theme": "artistes"
+    },
+    {
+      "id": "allzic_top_10",
+      "name": "Top 10",
+      "genre": "Les dix premiers",
+      "stream": "https://allzic22.ice.infomaniak.ch/allzic22.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_top_10.png",
+      "group": "allzic",
+      "theme": "tops"
+    },
+    {
+      "id": "allzic_top_20",
+      "name": "Top 20",
+      "genre": "Les vingt premiers",
+      "stream": "https://allzic41.ice.infomaniak.ch/allzic41.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_top_20.png",
+      "group": "allzic",
+      "theme": "tops"
+    },
+    {
+      "id": "allzic_top_50",
+      "name": "Top 50",
+      "genre": "Les cinquante premiers",
+      "stream": "https://allzic55.ice.infomaniak.ch/allzic55.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_top_50.png",
+      "group": "allzic",
+      "theme": "tops"
+    },
+    {
+      "id": "allzic_violon_classique",
+      "name": "Violon classique",
+      "genre": "Le violon et les cordes",
+      "stream": "https://allzic48.ice.infomaniak.ch/allzic48.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_violon_classique.png",
+      "group": "allzic",
+      "theme": "classique"
+    },
+    {
+      "id": "allzic_zen",
+      "name": "Zen",
+      "genre": "Musiques calmes et relaxation",
+      "stream": "https://allzic20.ice.infomaniak.ch/allzic20.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_zen.png",
+      "group": "allzic",
+      "theme": "ambiances"
+    },
+    {
+      "id": "allzic_zouk",
+      "name": "Zouk",
+      "genre": "Zouk et musiques des Antilles",
+      "stream": "https://allzic28.ice.infomaniak.ch/allzic28.mp3",
+      "image": "https://raw.githubusercontent.com/Webfred34/neptune-tv-updates/main/logos/allzic_zouk.png",
+      "group": "allzic",
+      "theme": "monde"
+    }
+  ]
+}
