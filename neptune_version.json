@@ -1,6 +1,6 @@
 {
-  "versionCode": 1201,
-  "versionName": "1.0.1201",
-  "changelog": "Films et séries :\n\n• un bouton « Fiche » rejoint les contrôles du lecteur,\n  sur la box comme sur téléphone et tablette : il ouvre\n  l'affiche, le résumé et le casting de ce que vous regardez,\n  sans quitter la vidéo\n• la lecture se met en pause le temps de la consultation,\n  et repart exactement où elle s'était arrêtée\n• un acteur ouvre sa propre fiche, comme dans le catalogue",
-  "downloadUrl": "https://github.com/Webfred34/neptune-tv-updates/releases/download/1.0.1201/Neptune_1.0.1201.apk"
+  "versionCode": 1219,
+  "versionName": "1.0.1219",
+  "changelog": "• Ajout des webradios Allzic : 79 stations\n  rangées en dix dossiers\n• Correctifs de navigation à la télécommande",
+  "downloadUrl": "https://github.com/Webfred34/neptune-tv-updates/releases/download/1.0.1219/Neptune_1.0.1219.apk"
 }
