@@ -1,6 +1,6 @@
 {
-  "versionCode": 1219,
-  "versionName": "1.0.1219",
-  "changelog": "• Ajout des webradios Allzic : 79 stations\n  rangées en dix dossiers\n• Correctifs de navigation à la télécommande",
-  "downloadUrl": "https://github.com/Webfred34/neptune-tv-updates/releases/download/1.0.1219/Neptune_1.0.1219.apk"
+  "versionCode": 1241,
+  "versionName": "1.0.1241",
+  "changelog": "• Ajout de Opera VPN :\n  choix du proxy par pays\n• La radio continue de jouer\n  quand l'écran du mobile s'éteint\n• Le résumé du programme en cours\n  s'affiche sous le titre\n• Correctifs de navigation tactile",
+  "downloadUrl": "https://github.com/Webfred34/neptune-tv-updates/releases/download/1.0.1241/Neptune_1.0.1241.apk"
 }
